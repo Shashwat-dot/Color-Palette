@@ -1,0 +1,97 @@
+body{
+    background-image: linear-gradient(to right,#E85D75,#C76D7E,#9F8082,#8D918B,#AD9B9A);
+    text-align: center;
+    background-size: cover;
+}
+.heading{
+    color: white;
+    position: absolute;
+    font-size: 70px;
+    top: 1%;
+    left: 35%;
+}
+.color{
+    position: absolute;
+    top: 54%;
+    color: black;
+    left: 19%;
+    font-size: 20px;
+}
+#c1{
+    left: 32.5%;
+}
+#c2{
+    left: 45.5%;
+}
+#c3{
+    left: 58.5%;
+}
+#c4{
+    left: 71.5%;
+}
+button{
+    color: black;
+    background-image: linear-gradient(to right,#07beb8,#3dccc7,#68d8d6,#9ceaef,#c4fff9);
+    position: absolute;
+    height: 6%;
+    top: 28%;
+    left: 43%;
+    border: 1px solid black;
+    border-radius: 5px;
+    box-shadow: 0px 0px 5px 2px black;
+}
+button:hover{
+    cursor: pointer;
+}
+div{
+    width: 1000px;
+    height: 200px;
+    border: 1px solid none;
+    margin: auto;
+    background-color: #fff;
+}
+#end{
+    border-top-left-radius: 10px;
+    border-bottom-left-radius: 10px;
+}
+#end4{
+    border-top-right-radius: 10px;
+    border-bottom-right-radius: 10px;
+}
+#main{
+    margin-top: 320px;
+    display: flex;
+    border: 5px solid black;
+    border-radius: 15px;
+    box-shadow: 0px 0px 5px 2px black;
+}
+@media (max-width:451px) {
+    body{
+        background-image: linear-gradient(to right,#0D5EA6,#EAA64D,#C78A3B,#A16D28);
+    }
+    .heading{
+        font-size: 40px;
+        position:absolute;
+        left: 12vh;
+    }
+    button{
+        color: white;
+        width: 250px;
+        position: absolute;
+        left: 13vh;
+        box-shadow: 0px 0px 5px 2px black;
+        background-image: linear-gradient(to right,#6c757d,#495057,#343a40,#212529);
+    }
+    #main{
+        /* width: 80%;
+        height: 27.5%; */
+        width: 22.5rem;
+        position: absolute;
+        top: 50px;
+        z-index: 1;
+        left: 8%;
+    }
+    .color{
+        display: none;
+    }
+}
